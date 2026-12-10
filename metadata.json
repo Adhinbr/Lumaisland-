@@ -1,0 +1,6 @@
+{
+  "name": "LumaIsland",
+  "description": "Ultra-lightweight 60-120fps Android Dynamic Island with live music spectrum lines, calls, interactive notifications, and customizable Google-style glowing edge lights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
